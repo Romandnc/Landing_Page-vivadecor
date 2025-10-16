@@ -1,0 +1,429 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+ 
+ 
+*{
+    margin:0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+ 
+/* Estilizando o Cabeçalho */
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+    font-size: 18px;
+    color:black;
+}
+ 
+button{
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 30px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    background-color: #1f1f1f;
+}
+ 
+/* Estilização global*/
+.cabecalho{
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;}
+ 
+.links-navagacao{
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+}
+ 
+/*Estilizando apresentação */
+.titulo{
+    color: #1f1f1f;
+    font-size: 150px;
+    font-weight: 500;
+}
+.titulo-servico{
+    color: #1f1f1f;
+    font-size: 30px;
+    font-weight: 500;
+}
+.titulo-secundario{
+    color: #1f1f1f;
+    font-size: 50px;
+    font-weight: 500;
+}
+
+/*Estilizando conteudo principal */
+.paragrafo {
+    font-size: 20px;
+    color: #4e4e59;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+.descricao-servico{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.descricao-servico-texto{
+    width: 65%;
+}
+ 
+.descricao-servico-texto p{
+    width: 60%;
+    margin-top: 25px;
+}
+
+.numeros-projetos{
+    display: flex;
+ 
+}
+.numeros-projetos > p{
+    color: chartreuse;
+}
+
+.efeito-numero{
+    display: block;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.button-principal{
+font-size: 22px;
+padding: 25px 70px;
+}
+
+.apresentacao-numeros-marca{
+display: flex;
+justify-content: space-between;
+margin-top: 25px;
+}
+.quantidade-projetos{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+}
+/* estilizando a sessao de serviços */
+
+.titulo-tracejado{
+    gap: 15px;
+    display: flex;
+    align-items: center;
+}
+.titulo-tracejado hr{
+width: 80px;
+border: none;
+background-color: black;
+}
+
+.tipos-servicos{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+ 
+.servico{
+    width: 20%;
+    gap: 30px;
+    display: flex;
+    align-items: flex-start;
+}
+.servicos-principais{
+margin: 60px 0px;
+}
+/* estilizando a sesão de serviços */
+.projecao{
+display: flex;
+align-items: stretch;
+justify-content: space-between;
+}
+
+.projecao > img{
+    width: 800px;
+    height: 700px;
+    object-fit: cover;
+    object-position: right;
+    transition-duration: 1.5s;
+}
+
+.projecao > img:hover{
+    object-position: left;
+}
+
+.projecao-textos{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;    
+}
+
+.dropdown{
+    width: 100%;
+    padding: 30px 0px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+}
+.passos-simples{
+    gap: 30px;
+    display: flex;
+}
+ 
+.passo-icone hr{
+    border: none;
+    background-color: #bababa;
+    width: 2px;
+    height: 90px;
+}
+ 
+.passo-icone{
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.balao{
+    margin: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.projecao-passos{
+    gap:30px
+}
+
+.passo-texto p{
+    margin-top: 15px;
+}
+
+.projecao-em-etapas{
+    margin: 150px 0px;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+h2{
+    font-size: 50px;
+}
+
+/* estilizando a seção de depoimentos */
+.card{
+    width: 500px;
+    height: 450px;
+    background-color: #1f1f1f;
+    padding:30px 50px;
+    border-radius: 9px;
+    margin: 15px;
+}
+
+.texto-branco, .nome-cliente{
+    color: white;
+    display: block;
+    font-size: 24px;
+}
+
+.texto-cinza{
+    color: #6d6d70;
+}
+.Cliente img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.Cliente{
+    gap: 15px;
+    display: flex;
+
+}
+.aspas{
+    color: white;
+    font-size: 120px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+ 
+.depoimentos-clientes{
+    display: flex;
+    justify-content: space-between;
+
+    border-radius:  5px;
+    padding: 30px 0px 0px 30px;
+    background-color: white;
+   
+}
+.conteudo-sesao-cliente{
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: flex-end;    
+}
+
+.slide{
+    padding: 15px;
+    background-color: #f1f0f5;
+    margin-right: 10px;
+}
+.slide:last-child{
+    transform: rotate(180deg);
+}
+
+
+
+.nossos-clientes{
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    position: relative;
+    
+    
+}
+
+.nossos-clientes > img{
+    margin-top: 0px;
+    left: 0px;
+    width: 55%;
+    position: absolute;
+    z-index: -1;
+    border-radius: 8px;
+}
+
+.nossos-clientes h2{
+    width: 30%;
+    margin-right:50px ;
+}
+
+.contato{
+    margin-top: 120px;
+    gap: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    flex-direction: column;
+}
+
+.contato > *{
+    width: 50%;
+    text-align: center;
+}
+
+form{
+    background-color: white;
+    border-radius: 8px;
+    width: 60% !important;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+
+    box-shadow: 0px 2px 20px 5px #7e36361f;
+    margin-bottom: 50px;
+
+    position: relative;
+    top: 80px;
+}
+
+form input{
+    width: 50%;
+    border: none;
+    font-size: 20px;
+}
+
+/* seção footer */
+footer{
+    background-color: black;
+    padding: 60px 0px;
+}
+footer .container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+input:focus{
+    outline: none;
+}
+
+.redes-sociais{
+    display: flex;
+}
+.redes-sociais-icon{
+    margin: 25px;
+    width: 50px;
+    height: 50px;
+    background-color: rgb(100, 99, 99);
+ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ 
+.VivaDecor{
+    width: 400px;
+    gap:30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.VivaDecor > img{
+    filter: invert(100%);    
+    width: 200px;
+}
+
+.links-rodape{
+    list-style-type: none;
+}
+.rodape-coluna, .rodape-coluna ul{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Ajustando a posição dos itens da primera seção*/
+
+.position-elementos{
+    position: relative;
+}
+.position-elementos > img{
+    margin-right: 80px;
+}
+.position-elementos button{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    z-index: 1;
+    height: 160px;
+}
+.contorno-quadrado{
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    border-radius: 8px;
+
+    position: absolute;
+    top:-20px;
+    left: -20px;
+    z-index: -1;    
+}
